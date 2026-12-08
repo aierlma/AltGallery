@@ -380,11 +380,11 @@
       "tintColor": "#4CAF50",
       "versions": [
         {
-          "version": "2.4.8",
-          "date": "2026-12-06T14:02:10Z",
-          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508,
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
           "minOSVersion": "15.0"
         }
       ]
@@ -956,12 +956,12 @@
       "tintColor": "#FF0000",
       "versions": [
         {
-          "version": "21.33.6",
-          "buildVersion": "21.33.6",
-          "date": "2026-11-23T00:34:29Z",
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
-          "size": 126259311,
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
+          "date": "2026-12-07T09:39:34Z",
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
+          "size": 137252271,
           "minOSVersion": "16.0"
         }
       ]
@@ -994,14 +994,25 @@
   "news": [
     {
       "appID": "com.example.kazumi",
-      "title": "Kazumi 2.4.8 · 06 Dec 2026",
-      "identifier": "Kazumi-release-2.4.8",
-      "caption": "Kazumi 2.4.8 is available.",
-      "date": "2026-12-06T14:02:10Z",
+      "title": "Kazumi 2.4.9 · 07 Dec 2026",
+      "identifier": "Kazumi-release-2.4.9",
+      "caption": "Kazumi 2.4.9 is available.",
+      "date": "2026-12-07T13:44:44Z",
       "tintColor": "#4CAF50",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/news.png",
       "notify": true,
-      "url": "https://github.com/Predidit/Kazumi/releases/tag/2.4.8"
+      "url": "https://github.com/Predidit/Kazumi/releases/tag/2.4.9"
+    },
+    {
+      "appID": "com.google.ios.youtube",
+      "title": "YouProEXTRA 21.49.5 · 07 Dec 2026",
+      "identifier": "YouProEXTRA-release-youproextra-ipa4",
+      "caption": "YouProEXTRA 21.49.5 is available.",
+      "date": "2026-12-07T09:39:34Z",
+      "tintColor": "#FF0000",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa4"
     },
     {
       "appID": "org.zhaohe.MiniWatts",
@@ -1134,17 +1145,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
       "notify": true,
       "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
-    },
-    {
-      "appID": "com.google.ios.youtube",
-      "title": "YouProEXTRA 21.33.6 · 23 Nov 2026",
-      "identifier": "YouProEXTRA-release-youproextra-ipa2",
-      "caption": "YouProEXTRA 21.33.6 is available.",
-      "date": "2026-11-23T00:34:29Z",
-      "tintColor": "#FF0000",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa2"
     },
     {
       "appID": "sb.moe.kumone",
