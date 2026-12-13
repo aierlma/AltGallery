@@ -305,12 +305,12 @@
       "tintColor": "#2563EB",
       "versions": [
         {
-          "version": "0.31.4",
+          "version": "0.32.0",
           "buildVersion": "1",
-          "date": "2026-12-10",
-          "localizedDescription": "Experimental SideStore compatibility package of iphone-use 0.31.4.\n\nUpstream tag: v0.31.4\nUpstream commit: 64d5d3b79326a7601d3181312bef8c1244f26b4d\nRunner archive SHA-256: 874738e03786e2f9e352e93965f1489a38d5dfc0ac94ea3f88ae0758866c08dc\n\nPackage build: 1\nIPA SHA-256: d9e2de9a01afc79a97ae1ef1859199c3921a7fc6d880382d74449c7a58289d87\nIPA size: 17969604 bytes\nMinimum iOS: 13.0\n\nCI validated the official source/build scripts, the embedded on-phone daemon symbols, the unsigned Xcode build, and the ad-hoc SideStore package layout.\nDevice installation, launch, and wireless operation are not claimed for this candidate until separately verified.\n\nSideStore must sign and refresh the package. This is not an official upstream release.",
-          "downloadURL": "https://github.com/aierlma/AltGallery/releases/download/iphone-use-0.31.4-sidestore-b1/iPhoneUse-Runner-0.31.4-SideStore-b1.ipa",
-          "size": 17969604,
+          "date": "2026-12-13",
+          "localizedDescription": "Experimental SideStore compatibility package of iphone-use 0.32.0.\n\nUpstream tag: v0.32.0\nUpstream commit: 2935ffe17483d4938375c33ce0ff35293a788cf8\nRunner archive SHA-256: df3670f273aff2ed61fb6ef03053d5aed004fedf61db5418042b6cc413a11d17\n\nPackage build: 1\nIPA SHA-256: 36322afe3588cb28eeb7eeac74ad1d4454eef0d065d9db43a64193876e81f9bb\nIPA size: 18419563 bytes\nMinimum iOS: 13.0\n\nCI validated the official source/build scripts, the embedded on-phone daemon symbols, the unsigned Xcode build, and the ad-hoc SideStore package layout.\nDevice installation, launch, and wireless operation are not claimed for this candidate until separately verified.\n\nSideStore must sign and refresh the package. This is not an official upstream release.",
+          "downloadURL": "https://github.com/aierlma/AltGallery/releases/download/iphone-use-0.32.0-sidestore-b1/iPhoneUse-Runner-0.32.0-SideStore-b1.ipa",
+          "size": 18419563,
           "minOSVersion": "13.0"
         }
       ]
@@ -993,6 +993,17 @@
   ],
   "news": [
     {
+      "appID": "com.leeguoo.iphone-use.runner.xctrunner",
+      "title": "iPhoneUse Runner 0.32.0 · compatibility candidate",
+      "identifier": "iPhoneUse Runner-release-iphone-use-0.32.0-sidestore-b1",
+      "caption": "SideStore compatibility candidate; device validation pending.",
+      "date": "2026-12-13T05:28:16Z",
+      "tintColor": "#2563EB",
+      "imageURL": "https://raw.githubusercontent.com/aierlma/AltGallery/refs/heads/master/apps/iPhoneUse/images/news.png",
+      "notify": true,
+      "url": "https://github.com/aierlma/AltGallery/releases/tag/iphone-use-0.32.0-sidestore-b1"
+    },
+    {
       "appID": "com.armsx2.ios",
       "title": "ARMSX2 nightly-20261213 · 13 Dec 2026",
       "identifier": "ARMSX2-release-nightly-20261213",
@@ -1046,17 +1057,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/news.png",
       "notify": true,
       "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.0"
-    },
-    {
-      "appID": "com.leeguoo.iphone-use.runner.xctrunner",
-      "title": "iPhoneUse Runner 0.31.4 · compatibility candidate",
-      "identifier": "iPhoneUse Runner-release-iphone-use-0.31.4-sidestore-b1",
-      "caption": "SideStore compatibility candidate; device validation pending.",
-      "date": "2026-12-10T04:40:15Z",
-      "tintColor": "#2563EB",
-      "imageURL": "https://raw.githubusercontent.com/aierlma/AltGallery/refs/heads/master/apps/iPhoneUse/images/news.png",
-      "notify": true,
-      "url": "https://github.com/aierlma/AltGallery/releases/tag/iphone-use-0.31.4-sidestore-b1"
     },
     {
       "appID": "com.suwayomi.tachideskSorayomi",
