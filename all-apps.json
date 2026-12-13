@@ -69,12 +69,12 @@
       "tintColor": "#0077B6",
       "versions": [
         {
-          "version": "5.2.5",
-          "buildVersion": "261113",
-          "date": "2026-11-18T12:04:44Z",
-          "localizedDescription": "本次更新重点优化手机端打开番剧详情和返回的体验，新增本地字体导入，并更新四个内置播放源。\r\n\r\n### 界面与交互\r\n\r\n- **优化番剧详情转场。** 点击卡片后，圆角小窗口从封面位置逐渐铺满全屏，返回时收回卡片。适配 Android 预测性返回和 iOS 侧滑返回手势。\r\n- **支持导入自定义字体。** 在「设置 → 外观 → 导入字体」选择本地 `.ttf` 或 `.otf` 文件，重启应用后会恢复已导入的字体。\r\n- **调整移动端底部导航。** 优化拖动切换和随滚动收起、显示的交互。社区发帖按钮随底栏一同收起。\r\n\r\n### 性能优化/修复\r\n\r\n- 优化 Android 首页触摸采样和海报网格绘制，减轻慢速滚动时的细节抖动。\r\n- 减少封面加载、详情刷新和播放选源时的重复处理。内存紧张时释放部分后台标签页。\r\n- 修复ios和macos异常播放器黑屏的问题。\r\n\r\n### 播放\r\n\r\n- 修复部分 HLS 视频因上游返回重复响应头而无法正常读取分片的问题。\r\n\r\n### 平台兼容\r\n\r\n- 统一 Android 各架构安装包的版本号，避免同一版本因架构不同而被识别为不同构建。\r\n- 同步 iOS 和 macOS 的媒体库与播放器渲染插件版本，并更新 Windows 打包流程以兼容六位构建号。\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.4+1101...5.2.5+261113",
-          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
-          "size": 23563780,
+          "version": "5.3.0",
+          "buildVersion": "261211",
+          "date": "2026-12-12T12:32:00Z",
+          "localizedDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏。（#44，@Yullieuli）\r\n- 修复 Bangumi 同步中断或返回不完整列表时可能误删收藏的问题。切换账号后，各账号的待同步修改分别保存。\r\n- 观看历史按番剧归并，可展开查看每一集的记录，也可按作品多选删除。切换播放源后，同一部番剧的记录仍可一起查看。（#44，@Yullieuli）\r\n\r\n### 搜索与播放源\r\n\r\n- 重做播放源选择面板，集中显示目标集数、搜索进度和可即播线路。多个来源指向同一视频地址时会合并展示，仍可手动选择来源与线路。\r\n- 优化自动换源。播放失败时先刷新当前地址，再尝试同一集的其他线路和匹配片源。手动选源优先，减少同名作品、不同季度之间的误匹配。\r\n- 聚合搜索现在会陆续显示各来源的结果。单个来源搜索失败时可直接重试，遇到站点验证时可在应用内打开验证页，完成后继续搜索。（#44，@Yullieuli）\r\n- 优化规则中心的订阅刷新与规则选择。同一规则出现在多个订阅中时，优先采用可下载的较新版本。\r\n\r\n### 下载与媒体库\r\n\r\n- 修复批量缓存可能选错集数或线路的问题。任务沿用提交时的选择，关闭选集面板或继续换源播放后，下载仍可在后台进行。\r\n- 优化 HLS 断点续传。重试时复用与当前播放列表匹配的已下载分片，修复部分按字节范围切片的视频下载不完整的问题。\r\n- 修复部分 HLS 片源预加载下一集时混用两集分片的问题。优化磁力链接与种子的边下边播，拖动进度时优先下载目标位置所需的数据。\r\n- 修复 WebDAV 目录名含空格、`#` 或 `?` 时可能无法打开的问题。目录读取失败可直接重试，空目录和没有可播放文件的目录会分别提示。\r\n\r\n### 平台与界面\r\n\r\n- Windows 首页新增「继续观看」，优先显示今日更新的番剧。点击可从上次位置续播，已看完当前集时可接着播放下一集。（#44，@Yullieuli）\r\n- Windows 播放器支持滚轮调节播放音量，全屏时鼠标静置会自动隐藏。倍速、画面、投屏和「一起看」统一使用侧边面板，手机竖屏时从底部打开。（#44，@Yullieuli）\r\n- 移除 Windows 实验室中的 DLSS 5 视频增强及其帧生成选项。修复 AnimeJaNai「同帧对比」期间切集后仍等待上一集画面的问题。\r\n- Android 新增 `gpu-next` 视频渲染选项，设备不兼容时自动回退到 `gpu`。\r\n- 优化 Android TV 遥控器操作，方向键可快进、快退，返回键逐层收起选集面板和播放控件。刷新登录二维码后旧码失效，关闭日志导出窗口时会结束临时分享。\r\n\r\n### 首页、社区与应用更新\r\n\r\n- 优化首页轮播、排行榜和长评论列表的加载与滚动，减少重复请求。切换标签页后保留浏览位置。\r\n- 修正更新时间表中深夜放送和跨日上线的归属，改善周日深夜与下周一交界处的剧集显示。\r\n- 修复社区评论连续点击时重复发送的问题。发送失败会保留草稿，发送期间新输入的文字也会保留。\r\n- 应用线路切换即时生效。番剧详情、放送表等公开接口暂时不可用时，会自动尝试备用线路。（#44，@Yullieuli）\r\n- 更新服务暂时不可用时，自动从 GitHub Releases 检查当前平台的版本。修复已安装最新版仍可能收到强制更新提示的问题。（#44，@Yullieuli）\r\n- 重整手机、桌面与 TV 共用的播放逻辑。\r\n## What's Changed\r\n* fix(player): 按集号定位剧集、支持长按标记看过，修复追番无响应 by @Yullieuli in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n## New Contributors\r\n* @Yullieuli made their first contribution in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.5+261113...5.3.0+261211",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+          "size": 23663604,
           "minOSVersion": "13.0"
         }
       ]
@@ -167,11 +167,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261210",
-          "date": "2026-12-10T11:00:28Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: overlays from the quick menu, set per game\n- Android: a held L2/R2 stays held while a stick moves\n- GS: the burst memo's filter is keyed by a quick key, not the signature\n- GS: one packet compare per burst memo lookup, block hashes read once\n- GS: the copy road's box holds the last row and column of a line\n- GS: the burst memo files a burst under a hash of its whole first draw\n- GS/Vulkan: draws that read the target as input attachments join the driver's run\n- Android: regenerate the PGO profile on master after the placement merge\n- Placement: a kept IOP thread off goes back on only where the IOP's work puts the EE over the frame\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: a kept IOP thread off goes back on when the EE's serial path is over the frame\n- Placement: the window record carries the EE's waits on the other threads\n- microVU: Shutdown closes the VU thread that Reserve opened\n- MTVU: Wait for path-1 room on what the GS thread has read, not on its lock\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: the IOP thread off is left on after two sessions without a verdict\n- Placement: at full speed, try the IOP thread the game database started off\n- Placement: sessions with only void looks do not freeze a switch\n- Placement: a first win the scene moved under keeps a switch only beside a second win\n- Placement: a structural look that beats both its baselines counts, even when they disagree\n- Android tests: a game's settings screen saves its thread choices as its own\n- Placement: Auto does not run the GS split where its frame threads outnumber the fast processors\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: a structural look that plainly loses ends early and is its own verdict\n- Placement: the window record says how many controller windows were late\n- Placement: a sleep is ruled off for late frames only when spinning would have had fewer\n- Placement: blame a sleep for a late frame only for oversleep past its own usual\n- Settings: one description of Auto that holds on every platform\n- Placement: a database entry that turns a thread on is where Auto starts\n- Spin time: the thread clock only for a spin that yields or is held off\n- Placement: resetting a running game's record cannot race its writes\n- Placement: the record's writes leave the CPU thread\n- Settings: a memory settings section can be set whole before it exists\n- Placement: a loss remembered with a prime is removed from the record too\n- Tests: the caught-spin tests hold under load\n- Android: the gsrunner and eerunner link the LTO core with emulated TLS below API 29\n- Placement: a database entry that turns a thread on yields to the global choice\n- Settings: delete thread pinning, Affinity Control Mode and gsrunner's -affinity\n- Placement: the record of each game is a file of its own\n- GameDB: the IOP thread entries come back, and iopThread: 1 turns the thread on\n- Settings: a game's own on/off thread switches become its On or Off\n- Settings pages: the GS split sits with the live settings; no gaps in Qt's grid\n- Translations: the VU1, IOP and GS split thread choices' strings\n- Android: a thread choice outside Auto, On and Off is Auto, as in the core\n- GameDB: the VU1 and IOP thread entries are not offered as switchable fixes\n- Placement: a game database entry beats the global thread choice\n- Placement: remove unused code and correct two comments\n- IOP thread: a PS1 mode switch no longer resets the EE recompiler\n- Spin time is the waiting thread's own processor time where the wait yields\n- Placement: the CPU thread's reads and the limits take no lock the sampler holds\n- Placement: setting and forcing a wait policy cannot lose each other's write\n- VMManager: the limiter's timer slack goes back when the VM shuts down\n- GS: the ring-full wait for the back thread follows the GS back group\n- Placement: a thread that registers between VMs gets the whole cpuset\n- Placement: a follower of the prime's owner runs on the rest of its class\n- Placement: a switch's undecided line is read without the locale\n- Placement: a plan kept while a thread is forced does not store the forced thread\n- Placement: a second look is not run at full speed\n- Placement: the prime arbiter leaves a disturbance's window and a pair's looks alone\n- Tests: the lockstep tests' settings guard restores the SIF deferral setting\n- iOS: the VU1 thread and GS multi-threading are Auto, On or Off\n- VMManager: the VU1 thread's Auto default counts every core on Apple too\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: count each wait group's spins that caught their work, and its sleeps\n- Threading: a kernel semaphore wait that a signal interrupts waits again\n- Placement: delete the planner's ranking of whole plans by demand\n- Placement tests: a semaphore wait's lateness is checked against its release\n- Placement: judge a late frame with the oversleep and longest frame of its own window\n- Placement: rule a sleep off on its recent late frames, not its lifetime rate\n- Placement: a look that measured no processor time is cancelled, not a miss\n- Placement: a group whose look missed is not looked at again that boot\n- Placement: state the sleep verdict's reasons in measured figures\n- Placement: a limiter sleep entered past its deadline overslept nothing\n- Placement: no sleeping wait is decided on one 3-second look\n- Placement: judge a sleeping wait by how late its own wake-ups were\n- Placement: keep a structural switch on one winning look and one that did not lose\n- Android: regenerate the PGO profile on the thread placement source\n- Placement: a late frame counts against a sleep only within what the wait really slept\n- Placement: replay the Android device chains of the sleep verdicts; store the counts every 10 s\n- Placement: the boot line names the sleep verdicts the record holds\n- Placement: a sleep verdict needs counts from both sides that can bear being final\n- Placement: only a late frame an oversleep could make counts for or against a sleep\n- Placement: a sleep whose late frames were the game's stays for the game\n- Placement: a sleep the late-frame count rules off stays off for the game\n- Placement: a dropped sleep's late-frame counts carry over to the next boot\n- Auto-tune: test that Spider-Man 3's night scene is not offered No Readbacks\n- Auto-tune: the download mode is offered only where the GS thread waits on readbacks\n- GS: count the GS thread's waits on the GPU on OpenGL and Metal\n- Auto-tune: the GPU-wait line is 0.2 waits per vsync\n- Placement: after each pair of looks, auto-tune gets one lever trial\n- Auto-tune: a slow game whose GS thread waits for the GPU every frame is GPU-bound\n- Auto-tune: a placement switch is settled as long as placement settles it\n- Placement: the shortfall door counts slow windows over a span\n- Placement: a pooled verdict needs two counted looks\n- Placement: a free change's longest-frame allowance follows the baseline's spread\n- Turning the EE cycle-rate governor on or off keeps the recompiled code\n- Turning the IOP thread on or off keeps the recompiled code\n- Placement: hold auto-tune back only while a look runs or is due\n- Placement: a switch with no verdict is remembered and decided from its pooled looks\n- Placement: a sleep dropped before there is a spinning rate is judged once there is one\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261208...0a9a34bac53742fb165e7ac195b405614cdca51a",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
-          "size": 41576863,
+          "version": "nightly-20261213",
+          "date": "2026-12-13T01:03:20Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Tests: the worker's hold in the WaitForEmpty tests starts after the wait\n- iOS: stop the menu music players instead of pausing them\n- iOS: the live preview return pill sits below the Dynamic Island\n- iOS: one Settings Preset checked at a time, shown in the Settings list\n- iOS: Sorani Kurdish as an app language\n- Android: put scrambled DualSense / DualShock 4 layouts back\n- Placement: judge a plan only with the processors it was made for\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261212...6dda8839a15d9f827809a21382163b9209b35ddb",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
+          "size": 42473967,
           "minOSVersion": "17.0"
         }
       ]
@@ -428,11 +428,11 @@
       "tintColor": "#F0D060",
       "versions": [
         {
-          "version": "0.4.1",
-          "date": "2026-12-11T14:03:53Z",
-          "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#258, #255).\n- **macOS**: entering or leaving a playlist no longer flickers (#258, #255).\n- **macOS**: card grids no longer break their columns when the sidebar is shown or hidden (#253).\n- **iOS**: the comments page opened from the lyrics is no longer empty, and the Personal FM, artist and podcast play buttons respond again (#258, #257, #259).\n- **iOS**: lyric lines no longer show twice at line changes, and Daily Recs no longer shows its title twice (#258, #254).\n- **iOS**: Import Source in Settings looks like the other rows, and testing a custom source right after importing it no longer reports a failure (#261).\n\n### Improved\n\n- **macOS**: the first opening of Now Playing after launch is smoother, and showing or hiding the sidebar costs less (#252, #253).\n\n---\n\n### 新增\n\n- **下载**：可以单独设置下载音质（默认跟随播放音质）；网易云不让下载的歌会从已启用的音源下载，校验通过后才保存（#260、#256）。\n- **下载**：已下载的歌曲可以导出为「歌手 - 歌名」文件，macOS 存到指定文件夹，iOS 通过分享面板（#260、#256）。\n\n### 修复\n\n- **歌词**：重新打开应用后，歌词会马上显示，不用再等 4–5 秒（#254）。\n- **macOS**：设置里的开关改用应用的红色，不再是系统蓝；「空间音频」说明会占满整行（#258、#255）。\n- **macOS**：进入或返回歌单时不再闪烁（#258、#255）。\n- **macOS**：显示或隐藏侧边栏时，卡片网格不再错位（#253）。\n- **iOS**：从歌词右滑打开的评论页不再是空的，私人漫游、歌手和播客的播放按钮可以正常点了（#258、#257、#259）。\n- **iOS**：换行时歌词不再出现重影，每日推荐的标题不再显示两遍（#258、#254）。\n- **iOS**：设置里的「导入音源」和其他行样式一致，导入后马上点「测试」也不会再报失败（#261）。\n\n### 改进\n\n- **macOS**：启动后第一次打开播放页更流畅，显示或隐藏侧边栏的开销更小（#252、#253）。",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
-          "size": 4771288,
+          "version": "0.4.2",
+          "date": "2026-12-12T09:20:32Z",
+          "localizedDescription": "### Fixed\n\n- **AutoMix**: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n---\n\n### 修复\n\n- **AutoMix**：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
           "minOSVersion": "16.0"
         }
       ]
@@ -993,6 +993,39 @@
   ],
   "news": [
     {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 nightly-20261213 · 13 Dec 2026",
+      "identifier": "ARMSX2-release-nightly-20261213",
+      "caption": "ARMSX2 nightly-20261213 is available.",
+      "date": "2026-12-13T01:03:20Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261213"
+    },
+    {
+      "appID": "ani.baka",
+      "title": "AniBaka 5.3.0 · 12 Dec 2026",
+      "identifier": "AniBaka-release-5.3.0+261211",
+      "caption": "AniBaka 5.3.0 is available.",
+      "date": "2026-12-12T12:32:00Z",
+      "tintColor": "#0077B6",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
+      "notify": true,
+      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.3.0+261211"
+    },
+    {
+      "appID": "sb.moe.kumone",
+      "title": "Kumone 0.4.2 · 12 Dec 2026",
+      "identifier": "Kumone-release-v0.4.2",
+      "caption": "Kumone 0.4.2 is available.",
+      "date": "2026-12-12T09:20:32Z",
+      "tintColor": "#F0D060",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/news.png",
+      "notify": true,
+      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.2"
+    },
+    {
       "appID": "com.ligg.anime_flow",
       "title": "AnimeFlow 2.8.0 · 11 Dec 2026",
       "identifier": "AnimeFlow-release-v2.8.0",
@@ -1004,17 +1037,6 @@
       "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.0"
     },
     {
-      "appID": "sb.moe.kumone",
-      "title": "Kumone 0.4.1 · 11 Dec 2026",
-      "identifier": "Kumone-release-v0.4.1",
-      "caption": "Kumone 0.4.1 is available.",
-      "date": "2026-12-11T14:03:53Z",
-      "tintColor": "#F0D060",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/news.png",
-      "notify": true,
-      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.1"
-    },
-    {
       "appID": "com.github.cyrilpeng.veneranext",
       "title": "VeneraNext 1.20.0 · 11 Dec 2026",
       "identifier": "VeneraNext-release-v1.20.0",
@@ -1024,17 +1046,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/news.png",
       "notify": true,
       "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.0"
-    },
-    {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261210 · 10 Dec 2026",
-      "identifier": "ARMSX2-release-nightly-20261210",
-      "caption": "ARMSX2 nightly-20261210 is available.",
-      "date": "2026-12-10T11:00:28Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261210"
     },
     {
       "appID": "com.leeguoo.iphone-use.runner.xctrunner",
@@ -1189,17 +1200,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/news.png",
       "notify": true,
       "url": "https://github.com/open-ani/animeko/releases/tag/v6.4.1"
-    },
-    {
-      "appID": "ani.baka",
-      "title": "AniBaka 5.2.5 · 18 Nov 2026",
-      "identifier": "AniBaka-release-5.2.5+261113",
-      "caption": "AniBaka 5.2.5 is available.",
-      "date": "2026-11-18T12:04:44Z",
-      "tintColor": "#0077B6",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
-      "notify": true,
-      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.2.5+261113"
     },
     {
       "appID": "com.utmapp.UTM",
