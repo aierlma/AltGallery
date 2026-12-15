@@ -96,7 +96,7 @@
         {
           "version": "2.8.0",
           "date": "2026-12-11T15:18:56Z",
-          "localizedDescription": "## 更新内容\n\n# 2.8.0 更新\n\n## 新增\n\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\n- android需要连续返回两次才会退出应用\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\n\n## 优化\n\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\n- 移除android设备使用经典导航的背景色\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\n\n## 修复\n\n- 修复番剧详情页未登录时的收藏按钮样式问题\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "localizedDescription": "## 更新内容\r\n\r\n# 2.8.0 更新\r\n\r\n## 新增\r\n\r\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\r\n- android需要连续返回两次才会退出应用\r\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\r\n- 社区页面在线人数变化时添加动画效果\r\n\r\n## 优化\r\n\r\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\r\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\r\n- 移除android设备使用经典导航的背景色\r\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\r\n\r\n## 修复\r\n\r\n- 修复番剧详情页未登录时的收藏按钮样式问题\r\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\r\n\r\n---\r\n\r\n## 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
           "size": 40010764,
           "minOSVersion": "13.0"
@@ -167,11 +167,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261213",
-          "date": "2026-12-13T01:03:20Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Tests: the worker's hold in the WaitForEmpty tests starts after the wait\n- iOS: stop the menu music players instead of pausing them\n- iOS: the live preview return pill sits below the Dynamic Island\n- iOS: one Settings Preset checked at a time, shown in the Settings list\n- iOS: Sorani Kurdish as an app language\n- Android: put scrambled DualSense / DualShock 4 layouts back\n- Placement: judge a plan only with the processors it was made for\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261212...6dda8839a15d9f827809a21382163b9209b35ddb",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
-          "size": 42473967,
+          "version": "nightly-20261214",
+          "date": "2026-12-14T05:15:01Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: regenerate the PGO profile on the texture memo, line piece and readback kick spacing\n- GS/VK: price the readback kick's spacing from the kick's cost and the wait per unfinished draw\n- GS/VK: space the readback kick by the last frame's draws, drop its time budget\n- Android: give the Gradle daemon a 6 GB heap\n- GS/TC: a source takes a target's texture only when it shares it\n- GS: a target updated from its dirt leaves the target generation\n- GS: a source joining a page list leaves the page's version\n- Tests: a target moved to the front of its list ends a remembered invalidation by type\n- Tests: the memo's random sequences make two targets of one type at one block\n- GS: texture memo check mode compares every target, not only the remembered one\n- Tests: random sequences of texture cache work find nothing the memo missed\n- Tests: the texture memo's state is written only through its helpers\n- GS: a remembered texture lookup stands only while its source has dropped no blocks\n- GS: the texture cache's writes that a remembered lookup reads go through helpers that move its counters\n- GS: remember a draw's texture lookup and the invalidations after it that find nothing\n- GS/TC: removing a target's sources keeps the draw's own and detaches it\n- GS/TC: a 24-bit target uploaded whole without its alpha keeps its alpha range\n- GS/HW: a new target's preload keeps the target the draw's source was made from\n- GS/HW: the double-buffering invalidation removes the old target, not the draw's\n- GS/Vulkan: set VMA's frame index once a frame, not once a command buffer\n- GS: line-rule quads are no twin base; name LineRule in config dumps\n- GS: AA1 line coverage from the float quotient and one residual\n- GS: carry the line-rule quad's depth unclamped, and clamp it in the pipeline\n- GS: no line-rule quads under a colour ROV\n- GS: keep a line's 2x2 blocks alive for automatic-LOD texture samples\n- GS: give the alpha test's second pass the line rule\n- GS: lines at native resolution as one quad each, lit by the line rule in the pixel program\n- GS: split the line walk's setup from its steps\n- GS: run-program groups in a render pass that has a feedback loop declared\n- GS: the split front refuses AA1 coverage from its own registers before it drains\n- GS/HW: a draw bigger than the target height cache holds for its frame is not a row\n- GS/HW: a draw after a readback, or the first to write depth into an unused depth target, is not a row\n- GS/HW: a freed target leaves the row run\n- GS/HW: the row check counts six things a row skips, each on its own\n- Placement: a state load restarts the full-speed count\n- Placement: nothing moves the prime once the game holds full speed\n- Placement: the prime stays with its standing owner at full speed and goes where the frame waits\n- Placement: the prime's standing owner wins every close call\n- Placement: with the GS split, the prime is given wherever the big class holds the frame threads\n- GS/Metal: port Vulkan's self-priced readback-frame mid-frame kick\n- Counters: a state load keeps the hsync carry of the scanline in progress\n- SPU2: a loaded state keeps each voice's decoded ADPCM block\n- Tests: native scaling's copy of a strip lands where the draw reads it\n- GS/HW: a fractional-scale downscale copy lands where the region is\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261213...2eb73a345576e3519f635f24359491541f23b4e3",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+          "size": 42483616,
           "minOSVersion": "17.0"
         }
       ]
@@ -981,17 +981,39 @@
       "tintColor": "#0084ff",
       "versions": [
         {
-          "version": "0.10.1",
-          "date": "2026-11-25T07:00:41Z",
-          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\r\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\r\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\r\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\r\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\r\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
+          "version": "0.10.2",
+          "date": "2026-12-15T06:32:09Z",
+          "localizedDescription": "### What's Changed\r\n\r\n* fix: 点赞按钮接入已有震动反馈 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/234\r\n* fix: Android 上内容操作栏改为不透明，悬浮栏里的赞同胶囊去掉中性灰底 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/214\r\n* fix: 收起问题描述后让下方内容留在原处，避免整页空白 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/215\r\n* fix: 用户主页简介按 HTML 显示可见文本，不再出现 <br/> by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/241\r\n* fix: 段落评论数以段落评论接口为准，并修正段落评论分页参数 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/242\r\n* fix: 收藏夹显示修正：已收藏状态、按钮顺序与私密标记 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/240\r\n* feat: 本地过滤可扩展到所有内容列表 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/239\r\n* feat(layout): 双栏支持展开阅读、列表当前项高亮与水平安全区适配 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/249\r\n* iOS 首页接入原生导航栏与原位搜索，退出时保留阅读位置 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/247\r\n* feat: 支持用户头像、主页 banner 及多处详情页图片查看大图与保存 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/253\r\n* feat(rich-content): 划线讨论 Sheet、跨段划线评论修复与 iOS 评论图标高清绘制 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/248\r\n* 改善 iOS 液态玻璃导航栏的进退场动画和系统返回体验(ios26+会有更多原生的交互反馈，duo 的适配应该也会好许多，好吧 ipad 首页有点怪x) by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/246\r\n* fix: 设置里把首页顶部分区和底部导航栏分开列出并加说明 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/251\r\n* 修复 Android 回答详情惯性滚动时横纵滑动切换不灵敏的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/257\r\n\r\n### New Contributors\r\n* @hhh2210 made their first contribution in https://github.com/huamurui/zhihu-minus-minus/pull/234\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.1...v0.10.2",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "size": 14945592,
           "minOSVersion": "15.1"
         }
       ]
     }
   ],
   "news": [
+    {
+      "appID": "com.huamu013.ZhihuMinusMinus",
+      "title": "ZhihuMinusMinus 0.10.2 · 15 Dec 2026",
+      "identifier": "ZhihuMinusMinus-release-v0.10.2",
+      "caption": "ZhihuMinusMinus 0.10.2 is available.",
+      "date": "2026-12-15T06:32:09Z",
+      "tintColor": "#0084ff",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.2"
+    },
+    {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 nightly-20261214 · 14 Dec 2026",
+      "identifier": "ARMSX2-release-nightly-20261214",
+      "caption": "ARMSX2 nightly-20261214 is available.",
+      "date": "2026-12-14T05:15:01Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261214"
+    },
     {
       "appID": "com.leeguoo.iphone-use.runner.xctrunner",
       "title": "iPhoneUse Runner 0.32.1 · compatibility candidate",
@@ -1024,17 +1046,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/news.png",
       "notify": true,
       "url": "https://github.com/Predidit/Kazumi/releases/tag/2.5.0"
-    },
-    {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261213 · 13 Dec 2026",
-      "identifier": "ARMSX2-release-nightly-20261213",
-      "caption": "ARMSX2 nightly-20261213 is available.",
-      "date": "2026-12-13T01:03:20Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261213"
     },
     {
       "appID": "ani.baka",
@@ -1167,17 +1178,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/news.png",
       "notify": true,
       "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
-    },
-    {
-      "appID": "com.huamu013.ZhihuMinusMinus",
-      "title": "ZhihuMinusMinus 0.10.1 · 25 Nov 2026",
-      "identifier": "ZhihuMinusMinus-release-v0.10.1",
-      "caption": "ZhihuMinusMinus 0.10.1 is available.",
-      "date": "2026-11-25T07:00:41Z",
-      "tintColor": "#0084ff",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
     },
     {
       "appID": "com.kodjodevf.mangayomi",
