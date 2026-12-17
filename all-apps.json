@@ -644,11 +644,11 @@
       "tintColor": "#FF0000",
       "versions": [
         {
-          "version": "1.12.0",
-          "date": "2026-09-10T02:02:27Z",
-          "localizedDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where they were.\n- Clear the whole search history at once ([#121](https://github.com/verback2308/Opaline/issues/121)). The last row under Recent searches wipes the list, and it asks first.\n\n**Fixes**\n\n- The mini player no longer sits on top of the tab bar ([#118](https://github.com/verback2308/Opaline/issues/118)). Tapping a tab behind the collapsed player switches to that tab instead of reopening the video.\n- Stereo no longer gets spatialized on AirPods ([#119](https://github.com/verback2308/Opaline/issues/119)). Ordinary two-channel sound was being turned into a fake surround field that moved when you turned your head. Video that really is multichannel still spatializes.\n- The \"...\" menu stops closing on its own ([#128](https://github.com/verback2308/Opaline/issues/128)). It was reacting to the device being tilted or put down, which made it look random when you held the phone in your hand.\n\n**Also**\n\n- If your device is older than Opaline supports, the README now points at [a downport for iOS 9](https://github.com/Joeviocoe/Opaline) by another developer, which runs on the iPad 2, iPad 3, iPad mini and iPhone 4S ([#125](https://github.com/verback2308/Opaline/issues/125)).",
-          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-          "size": 6685919,
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
           "minOSVersion": "12.0"
         }
       ]
@@ -932,11 +932,11 @@
       "tintColor": "#2090E0",
       "versions": [
         {
-          "version": "1.20.0",
-          "date": "2026-12-11T13:01:07Z",
-          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读器设置中快捷定位和恢复默认位置（#241）。\n- 赞助页优先展示单独鸣谢，集体鸣谢改为独立入口。App 移除昵称搜索与人数统计，网页保留全名单搜索，默认收起集体名单。\n- 改进 Android 自定义存储目录的本地漫画读取，减少翻页时反复扫描文件夹的开销（#239）。\n- 提高鸿蒙安装包的构建稳定性，减少依赖下载中断造成的构建失败。\n\n### 修复\n\n- 漫画资料与章节加载期间保留返回按钮，图片尚未就绪时也能点按唤出菜单；加载失败可重试或导出日志，避免 iOS 用户因请求卡住而无法退出阅读器（#254）。\n- 修复瀑布流和连续阅读从历史续读时可能跳回前一页的问题；读到较短的末页时，书尾也不会留下多余空白。\n- 修复 Android 平板侧栏的设置按钮被系统导航栏遮挡的问题；较矮窗口中的侧栏可滚动访问全部入口（#247）。\n- 修复 Android 自定义存储目录中删除本地漫画时，勾选「同时删除磁盘上的文件」后文件仍保留的问题（#240）。\n- 赞助者取消展示后，旧版兼容名单也会同步隐藏；赞助名单刷新失败时保留已加载的新版名单，避免回退后丢失 Ko-fi 记录。\n- 修复正式版发布后官网更新清单未及时刷新的问题，让无法连接 GitHub 的设备也能及时看到新版本。\n- 完善官网、AltStore 与 WinGet 的发布同步，减少安装渠道更新遗漏。",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
-          "size": 22098051,
+          "version": "1.20.1",
+          "date": "2026-12-17T07:20:16Z",
+          "localizedDescription": "### 新增\n\n- 桌面阅读器按空格或 Page Down 前进，按 Shift + 空格或 Page Up 返回上一页或上一屏。按 M 可开关阅读菜单，点击菜单里的键盘图标可查看当前模式的快捷键（#252）。\n- 瀑布流阅读新增「显示章节交界提示」开关，默认开启。关闭后仅保留小幅间距，继续跨章阅读（#267）。\n- 评论支持漫画源声明的默认折叠发布选项和自定义展开提示，详情评论、章节评论及回复均可使用；未支持的源保持原来的界面（#269）。\n- 漫画源可为单条评论提供「评论操作」菜单，例如删除自己的评论或举报；可用操作由源按实际权限提供，原有点赞、投票和回复入口继续保留（#270）。\n\n### 改进\n\n- 统一评论输入与操作体验，发送期间继续编辑的草稿会保留；较长的操作确认说明可滚动查看，适配手机横屏和大字号。\n\n### 修复\n\n- 修复 TV 版遥控器无法进入主界面左侧导航栏的问题。移到内容区左边缘后按左键即可进入侧栏，按右键可回到内容区上次选中的位置。窄屏下也会跳过已隐藏的收藏夹列表（#275）。\n- 修复同步备份中含有同标识的重复漫画源脚本时，可能提示「key(...) already exists」并无法导入新漫画及阅读进度的问题；优先沿用此前生效的脚本。\n- 修复纵向连续和瀑布流点按翻页可能跳过长图未读内容的问题。点按和音量键按可视区域推进并保留重叠，最后一张长图也能继续向下读完（#268）。\n- 修复源脚本在取消加载后报错时反复无法退出阅读器、Windows 应用也无法正常关闭的问题，已有阅读进度继续保存（#262）。\n- 启动更新提醒等待身份验证完成和主界面就绪后显示，避免弹窗被遮挡或在解锁时消失；未显示的提醒不计入每日次数（#263）。\n- 更新说明只展示版本变更，移除重复的鸿蒙安装指南链接，减少旧版应用更新预览中的长地址。",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1%2B258.ipa",
+          "size": 22140462,
           "minOSVersion": "14.0"
         }
       ]
@@ -991,6 +991,28 @@
     }
   ],
   "news": [
+    {
+      "appID": "com.verback.YTLite",
+      "title": "Opaline 1.13.0 · 17 Dec 2026",
+      "identifier": "Opaline-release-1.13.0",
+      "caption": "Opaline 1.13.0 is available.",
+      "date": "2026-12-17T15:44:58Z",
+      "tintColor": "#FF0000",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/news.png",
+      "notify": true,
+      "url": "https://github.com/verback2308/Opaline/releases/tag/1.13.0"
+    },
+    {
+      "appID": "com.github.cyrilpeng.veneranext",
+      "title": "VeneraNext 1.20.1 · 17 Dec 2026",
+      "identifier": "VeneraNext-release-v1.20.1",
+      "caption": "VeneraNext 1.20.1 is available.",
+      "date": "2026-12-17T07:20:16Z",
+      "tintColor": "#2090E0",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/news.png",
+      "notify": true,
+      "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.1"
+    },
     {
       "appID": "com.huamu013.ZhihuMinusMinus",
       "title": "ZhihuMinusMinus 0.10.3 · 16 Dec 2026",
@@ -1089,17 +1111,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/news.png",
       "notify": true,
       "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.0"
-    },
-    {
-      "appID": "com.github.cyrilpeng.veneranext",
-      "title": "VeneraNext 1.20.0 · 11 Dec 2026",
-      "identifier": "VeneraNext-release-v1.20.0",
-      "caption": "VeneraNext 1.20.0 is available.",
-      "date": "2026-12-11T13:01:07Z",
-      "tintColor": "#2090E0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/news.png",
-      "notify": true,
-      "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.0"
     },
     {
       "appID": "com.suwayomi.tachideskSorayomi",
@@ -1364,17 +1375,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/news.png",
       "notify": true,
       "url": "https://github.com/donbytyqi/scenebox/releases/tag/v1.0.4"
-    },
-    {
-      "appID": "com.verback.YTLite",
-      "title": "Opaline 1.12.0 · 10 Sep 2026",
-      "identifier": "Opaline-release-1.12.0",
-      "caption": "Opaline 1.12.0 is available.",
-      "date": "2026-09-10T02:02:27Z",
-      "tintColor": "#FF0000",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/news.png",
-      "notify": true,
-      "url": "https://github.com/verback2308/Opaline/releases/tag/1.12.0"
     },
     {
       "appID": "com.miguel.psx3ios",
