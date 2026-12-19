@@ -21,13 +21,13 @@
       "tintColor": "#73b480",
       "versions": [
         {
-          "version": "2.2.5793",
-          "date": "2026-11-15",
-          "localizedDescription": "PiliPlus BTR 2.2.5793, build 5793\nBased on PiliPlus 2.2.1\n\nSource: 5132b4ab984e82da5d59b1283dc8b31eeedfea9d\nOfficial PiliPlus upstream: 217fb54f51f6764176319bbdedab2a7522d75401\nBTR author upstream: e133cd90fe3a518aa986e58145912d21bfe8706f\nMinimum iOS: 15.0\nIPA SHA-256: 8c1aeef03c215e694674bbe2cf373a8f3aeffc2074fe1c296a5ce2021f386c46\n\nBoth source histories are included. BTR tests, static analysis and unsigned iOS build passed. Sideloading is required. The numeric iOS version includes the personal build number so SideStore can offer this package as a source update.",
-          "downloadURL": "https://github.com/aierlma/PiliPlus/releases/download/v2.2.1-btr.5793-5132b4ab984e/PiliPlus-BTR-ios-2.2.1-btr.5793-unsigned.ipa",
-          "size": 25054095,
+          "version": "2.2.5832",
+          "date": "2026-12-19",
+          "localizedDescription": "PiliPlus BTR 2.2.5832, build 5832\nBased on PiliPlus 2.2.1\n\nSource: ecf97eec9082ed24f2ca2c8edb49716a9d588f97\nOfficial PiliPlus upstream: 72422c23d816e7d0b227f43f8917b04a1e2c2dd2\nBTR author upstream: e133cd90fe3a518aa986e58145912d21bfe8706f\nMinimum iOS: 15.0\nIPA SHA-256: a6972db8cdb7c67f4c391ec149bcf8e40bb8a05b72ff287f339682378c252884\n\nBoth source histories are included. BTR tests, static analysis and unsigned iOS build passed. Sideloading is required. The numeric iOS version includes the personal build number so SideStore can offer this package as a source update.",
+          "downloadURL": "https://github.com/aierlma/PiliPlus/releases/download/v2.2.1-btr.5832-ecf97eec9082/PiliPlus-BTR-ios-2.2.1-btr.5832-unsigned.ipa",
+          "size": 25108373,
           "minOSVersion": "15.0",
-          "buildVersion": "5793"
+          "buildVersion": "5832"
         }
       ]
     }
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "com.example.piliplus.btr",
-      "title": "PiliPlus BTR v2.2.1-btr.5793-5132b4ab984e · 15 Nov 2026",
-      "identifier": "PiliPlus BTR-release-v2.2.1-btr.5793-5132b4ab984e",
-      "caption": "PiliPlus BTR v2.2.1-btr.5793-5132b4ab984e is available.",
-      "date": "2026-11-15T18:03:19Z",
+      "title": "PiliPlus BTR v2.2.1-btr.5832-ecf97eec9082 · 19 Dec 2026",
+      "identifier": "PiliPlus BTR-release-v2.2.1-btr.5832-ecf97eec9082",
+      "caption": "PiliPlus BTR v2.2.1-btr.5832-ecf97eec9082 is available.",
+      "date": "2026-12-19T16:18:53Z",
       "tintColor": "#73b480",
       "imageURL": "https://raw.githubusercontent.com/aierlma/AltGallery/refs/heads/master/apps/PiliPlus-BTR/images/news.png",
       "notify": true,
-      "url": "https://github.com/aierlma/PiliPlus/releases/tag/v2.2.1-btr.5793-5132b4ab984e"
+      "url": "https://github.com/aierlma/PiliPlus/releases/tag/v2.2.1-btr.5832-ecf97eec9082"
     }
   ]
 }
