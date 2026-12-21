@@ -380,11 +380,11 @@
       "tintColor": "#4CAF50",
       "versions": [
         {
-          "version": "2.5.0",
-          "date": "2026-12-13T11:51:25Z",
-          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
           "minOSVersion": "15.0"
         }
       ]
@@ -740,11 +740,11 @@
       "tintColor": "#13A1FD",
       "versions": [
         {
-          "version": "0.17.0",
-          "date": "2026-12-20T05:46:45Z",
-          "localizedDescription": "> 已修正安装包中的版本号。此前安装 v0.17.0 的用户请重新下载安装，以消除重复更新提醒。\n\n此版本用 6.3 Astra 重构了多项基础设施，大幅改善了性能和能耗，推荐升级。更多优化正在规划中\r\n\r\n## 新功能\r\n\r\n- 新增诊断日志保存与导出功能。\r\n- 新增图片目标画质不可用时的备选画质设置，并调整默认图片画质。\r\n- 账号切换时显示进度。\r\n\r\n## 优化\r\n\r\n- 优化动图加载、循环播放和帧缓存，改善详情页滚动体验。\r\n- 优化图片加载、缩略图处理和原图预加载，减少浏览时的重复计算与网络请求。\r\n- 改进 iOS 插画全屏转场、缩放手势和多页瀑布流布局。\r\n- 优化响应式网格列数、插画卡片宽度及浏览历史页面的导航体验。\r\n\r\n## 问题修复\r\n\r\n- 修复 iOS 搜索框在冷启动及输入首个字符时失焦的问题。(@ZimingADR)\r\n- 修复应用长时间挂起后登录状态丢失，以及重新登录后设置重置的问题。(@ZimingADR)\r\n- 修复小说阅读器无法打开、阅读设置保存与关闭异常，以及详情封面拉伸的问题。(@ZimingADR)\r\n- 修复插画详情页横向滑动时意外返回、切换插画时闪烁，以及放大后拖动视口迟滞的问题。\r\n- 修复收藏列表状态同步及收藏、动态页面下拉刷新异常。\r\n- 修复图片缓存清理与动图帧缓存统计问题。\r\n- 修复直连重试和分段下载问题。\r\n- 修正帮助菜单及关于页面的链接。\r\n\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.3...v0.17.0",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-          "size": 10578078,
+          "version": "0.17.1",
+          "date": "2026-12-21T02:55:32Z",
+          "localizedDescription": "## 新功能\r\n\r\n- 更新弹窗支持渲染 Markdown 格式的更新日志，并可复制当前设备对应的安装包链接\r\n\r\n## 优化\r\n\r\n- 用原生库替代了手写的直连实现，HTTP/3 直连模式更稳定，性能更好。包体积有小幅增加。\r\n- 重构了 App 中以图片瀑布流为主的内容流组件，修正了多处遗留问题\r\n\r\n## 问题修复\r\n\r\n- 修复切换账号后，推荐画师和推荐标签停留在加载状态的问题。(@ZimingADR)\r\n- 修复多账号切换条目部分区域无法点击及缺少按下反馈的问题。(@ZimingADR)\r\n- 修复手动检查更新时弹窗样式不一致的问题。\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.0...v0.17.1",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+          "size": 13400842,
           "minOSVersion": "17.0"
         }
       ]
@@ -955,12 +955,12 @@
       "tintColor": "#FF0000",
       "versions": [
         {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-13T21:42:38Z",
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\r\n> - Live videos do not work.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.50.4_1.3.4.ipa",
-          "size": 138099901,
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21T19:25:11Z",
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\r\n> - Live videos do not work.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
+          "size": 139324719,
           "minOSVersion": "16.0"
         }
       ]
@@ -992,6 +992,39 @@
   ],
   "news": [
     {
+      "appID": "com.google.ios.youtube",
+      "title": "YouProEXTRA 21.51.1 · 21 Dec 2026",
+      "identifier": "YouProEXTRA-release-youproextra-ipa3",
+      "caption": "YouProEXTRA 21.51.1 is available.",
+      "date": "2026-12-21T19:25:11Z",
+      "tintColor": "#FF0000",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
+      "notify": true,
+      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa3"
+    },
+    {
+      "appID": "com.example.kazumi",
+      "title": "Kazumi 2.5.1 · 21 Dec 2026",
+      "identifier": "Kazumi-release-2.5.1",
+      "caption": "Kazumi 2.5.1 is available.",
+      "date": "2026-12-21T12:39:03Z",
+      "tintColor": "#4CAF50",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Predidit/Kazumi/releases/tag/2.5.1"
+    },
+    {
+      "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "title": "Pixiv-SwiftUI 0.17.1 · 21 Dec 2026",
+      "identifier": "Pixiv-SwiftUI-release-v0.17.1",
+      "caption": "Pixiv-SwiftUI 0.17.1 is available.",
+      "date": "2026-12-21T02:55:32Z",
+      "tintColor": "#13A1FD",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.17.1"
+    },
+    {
       "appID": "com.armsx2.ios",
       "title": "ARMSX2 nightly-20261220 · 20 Dec 2026",
       "identifier": "ARMSX2-release-nightly-20261220",
@@ -1001,17 +1034,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
       "notify": true,
       "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261220"
-    },
-    {
-      "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "title": "Pixiv-SwiftUI 0.17.0 · 20 Dec 2026",
-      "identifier": "Pixiv-SwiftUI-release-v0.17.0",
-      "caption": "Pixiv-SwiftUI 0.17.0 is available.",
-      "date": "2026-12-20T05:46:45Z",
-      "tintColor": "#13A1FD",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.17.0"
     },
     {
       "appID": "com.leeguoo.iphone-use.runner.xctrunner",
@@ -1100,28 +1122,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/news.png",
       "notify": true,
       "url": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.0"
-    },
-    {
-      "appID": "com.google.ios.youtube",
-      "title": "YouProEXTRA 21.50.4 · 13 Dec 2026",
-      "identifier": "YouProEXTRA-release-youproextra-ipa3",
-      "caption": "YouProEXTRA 21.50.4 is available.",
-      "date": "2026-12-13T21:42:38Z",
-      "tintColor": "#FF0000",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
-      "notify": true,
-      "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa3"
-    },
-    {
-      "appID": "com.example.kazumi",
-      "title": "Kazumi 2.5.0 · 13 Dec 2026",
-      "identifier": "Kazumi-release-2.5.0",
-      "caption": "Kazumi 2.5.0 is available.",
-      "date": "2026-12-13T11:51:25Z",
-      "tintColor": "#4CAF50",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Predidit/Kazumi/releases/tag/2.5.0"
     },
     {
       "appID": "ani.baka",
